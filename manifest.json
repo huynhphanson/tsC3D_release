@@ -1,0 +1,11 @@
+{
+  "version": "1.1.6",
+  "publishedAt": "2026-12-07",
+  "changelog": "Fix lỗi nền google map làm chậm hiệu năng",
+  "net48Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.6/packages/tsC3D.Shared.net48.dll",
+  "net48Sha256": "d7274a549d6c67c97eeaa1b2d5527f63b727af6af54abe3fe30a45abbbbb5b70",
+  "net80Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.6/packages/tsC3D.Shared.net80.dll",
+  "net80Sha256": "322cf4f0aff5ea2aa46c7facd07a09580b98e443a8dfe8967da4c42ddc1a91f0",
+  "redirectManifestUrl": "",
+  "enabledModules": [ "Basemap" ]
+}
