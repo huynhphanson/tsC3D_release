@@ -1,0 +1,166 @@
+{
+    "latestVersion":  "1.1.8",
+    "updatedAt":  "2026-12-11",
+    "releases":  [
+                     {
+                         "version":  "1.1.8",
+                         "publishedAt":  "2026-12-11",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "237358d",
+                         "changelog":  "Thiết kế lại luồng google maps",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "1a68b0d97d7a01beba2171c14c3e6e1c5c1efdcd838734432689760fe2579b0e",
+                         "net80Sha256":  "b35da15e04af03ea7de9e581b8bd827651bf7e1ffc93ad01cb35c0d700c5180a",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.8/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.7",
+                         "publishedAt":  "2026-12-08",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "T─âng tß╗æc ─æß╗Ö tß║úi tile bß║ún ─æß╗ô",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "dc1d654ef44cbfbe837a67dc00a0591bce6c76af525a41de4ecd9e02a68e3772",
+                         "net80Sha256":  "6ef4bbb4bc0b91500ff6b722a0cf856238ca7e9675cfc572e9a1a60a1a54b963",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.7/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.6",
+                         "publishedAt":  "2026-12-07",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Fix lß╗ùi nß╗ün google map l├ám chß║¡m hiß╗çu n─âng",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "d7274a549d6c67c97eeaa1b2d5527f63b727af6af54abe3fe30a45abbbbb5b70",
+                         "net80Sha256":  "322cf4f0aff5ea2aa46c7facd07a09580b98e443a8dfe8967da4c42ddc1a91f0",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.6/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.5",
+                         "publishedAt":  "2026-11-28",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Fix lß╗ùi cß║¡p nhß║¡t phi├¬n bß║ún bß╗ï cache",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "a29f98cad3a45cf4614d26eb73242667d07e78e1a55cb029fe6ea2ba1dbeee9b",
+                         "net80Sha256":  "65ade2b9c2c46d1ac70e83002d26a926030b6bd3707693f32db38c99ce536642",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.5/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.4",
+                         "publishedAt":  "2026-11-28",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß╗úng",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "3392a44112fed80a7fe4904ddf54dbbeb95ba19637fa3231610a539625d7801d",
+                         "net80Sha256":  "25d377ee1a1392555477cef8151ebf887420c8891547248b1941362fe2fecc3a",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.4/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.3",
+                         "publishedAt":  "2026-11-28",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "─Éiß╗üu chß╗ënh basemap t├ích biß╗çt bß║ún vß║╜",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "a8a4a5ccae987c7efbe56277fcb799947300f7942282fa4979ecdef1aa871094",
+                         "net80Sha256":  "e317c902d73f8a5ebf4b5c983688c1c85fbf6795624af39831221270a474b74c",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.3/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.2",
+                         "publishedAt":  "2026-11-27",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "─É├│ng g├│i nß╗ün bß║ún ─æß╗ô",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "e77980f57938ca404f013e3a942491242a4b732025cf80e37e04271f33029510",
+                         "net80Sha256":  "1345a1f24bb857d0a1ae5c72c48141b4621e5ac426f06c6ac126f7aef1369f36",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.2/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.1",
+                         "publishedAt":  "2026-11-26",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Bß╗ò sung bß╗Ö update",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "3eb6d55a9f5af86669ddc918aeda8e9a2a8a9f6f865c146b91025f1262363bf1",
+                         "net80Sha256":  "bb8ad91a653a0251c3faf8a17c0b6430dd995306fcff9f1156740228ed4592e4",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.1/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.1.0",
+                         "publishedAt":  "2026-11-26",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Google Live Basemap v├á streetview 1.0.2",
+                         "enabledModules":  [
+                                                "Basemap",
+                                                "KmlExport",
+                                                "CleanSync",
+                                                "PointManager",
+                                                "SurveyAdjustment"
+                                            ],
+                         "net48Sha256":  "6050a203e090734933290bc262b1edfd53b2bd310247a045563bdfcce877eed4",
+                         "net80Sha256":  "34c4b13fad97b04cb97d051715839264b7f0454f90102770ac287aec54c5f579",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.0/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.0.2",
+                         "publishedAt":  "2026-11-25",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Google Live Basemap v├á streetview 1.0.2",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "2f097ff351b02c8541d9f3c627f872c18c675aafd1fd00faa13bfe82a41fb644",
+                         "net80Sha256":  "eb4bb89b2f3fbcdf7e34e966141848bfc513d8051a64a963059640630b714190",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.0.2/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.0.1",
+                         "publishedAt":  "2026-11-25",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Google Live Basemap v├á streetview",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "db146ef020ccf31c7bb7d3463bc274e71a914691f291537669ac8569e3ef778a",
+                         "net80Sha256":  "f91a6bbc28dd77661a74a4041267a4ab56d847eaf48d73c0658ea2a811509092",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.0.1/tsC3D_Setup.zip"
+                     },
+                     {
+                         "version":  "1.0.0",
+                         "publishedAt":  "2026-11-25",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "",
+                         "changelog":  "Google Live Basemap \u0026 Hß╗ç tß╗ìa ─æß╗Ö 34 tß╗ënh/th├ánh VN-2000.",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "8fbfb715865ffc8bf41df5bc9b4c05de664aedd0aba436cc11a5700e6250a90a",
+                         "net80Sha256":  "",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.0.0/tsC3D_Setup.zip"
+                     }
+                 ]
+}

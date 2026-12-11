@@ -1,11 +1,13 @@
 {
-  "version": "1.1.7",
-  "publishedAt": "2026-12-08",
-  "changelog": "Tăng tốc độ tải tile bản đồ",
-  "net48Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.7/packages/tsC3D.Shared.net48.dll",
-  "net48Sha256": "dc1d654ef44cbfbe837a67dc00a0591bce6c76af525a41de4ecd9e02a68e3772",
-  "net80Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.7/packages/tsC3D.Shared.net80.dll",
-  "net80Sha256": "6ef4bbb4bc0b91500ff6b722a0cf856238ca7e9675cfc572e9a1a60a1a54b963",
+  "version": "1.1.8",
+  "publishedAt": "2026-12-11",
+  "releaseKind": "patch",
+  "sourceCommit": "237358d",
+  "changelog": "Thiết kế lại luồng google maps",
+  "net48Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.8/packages/tsC3D.Shared.net48.dll",
+  "net48Sha256": "1a68b0d97d7a01beba2171c14c3e6e1c5c1efdcd838734432689760fe2579b0e",
+  "net80Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.8/packages/tsC3D.Shared.net80.dll",
+  "net80Sha256": "b35da15e04af03ea7de9e581b8bd827651bf7e1ffc93ad01cb35c0d700c5180a",
   "redirectManifestUrl": "",
   "enabledModules": [ "Basemap" ]
 }
