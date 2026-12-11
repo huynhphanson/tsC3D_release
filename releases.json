@@ -20,7 +20,7 @@
                          "publishedAt":  "2026-12-08",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "T─âng tß╗æc ─æß╗Ö tß║úi tile bß║ún ─æß╗ô",
+                         "changelog":  "Tăng tốc độ tải tile bản đồ",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -33,7 +33,7 @@
                          "publishedAt":  "2026-12-07",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Fix lß╗ùi nß╗ün google map l├ám chß║¡m hiß╗çu n─âng",
+                         "changelog":  "Fix lỗi nền google map làm chậm hiệu năng",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -46,7 +46,7 @@
                          "publishedAt":  "2026-11-28",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Fix lß╗ùi cß║¡p nhß║¡t phi├¬n bß║ún bß╗ï cache",
+                         "changelog":  "Fix lỗi cập nhật phiên bản bị cache",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -59,7 +59,7 @@
                          "publishedAt":  "2026-11-28",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß╗úng",
+                         "changelog":  "Fix nền bản đồ nằm trên đối tượng",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -72,7 +72,7 @@
                          "publishedAt":  "2026-11-28",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "─Éiß╗üu chß╗ënh basemap t├ích biß╗çt bß║ún vß║╜",
+                         "changelog":  "Điều chỉnh basemap tách biệt bản vẽ",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -85,7 +85,7 @@
                          "publishedAt":  "2026-11-27",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "─É├│ng g├│i nß╗ün bß║ún ─æß╗ô",
+                         "changelog":  "Đóng gói nền bản đồ",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -98,7 +98,7 @@
                          "publishedAt":  "2026-11-26",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Bß╗ò sung bß╗Ö update",
+                         "changelog":  "Bổ sung bộ update",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -111,7 +111,7 @@
                          "publishedAt":  "2026-11-26",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Google Live Basemap v├á streetview 1.0.2",
+                         "changelog":  "Google Live Basemap và streetview 1.0.2",
                          "enabledModules":  [
                                                 "Basemap",
                                                 "KmlExport",
@@ -128,7 +128,7 @@
                          "publishedAt":  "2026-11-25",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Google Live Basemap v├á streetview 1.0.2",
+                         "changelog":  "Google Live Basemap và streetview 1.0.2",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -141,7 +141,7 @@
                          "publishedAt":  "2026-11-25",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Google Live Basemap v├á streetview",
+                         "changelog":  "Google Live Basemap và streetview",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],
@@ -154,7 +154,7 @@
                          "publishedAt":  "2026-11-25",
                          "releaseKind":  "patch",
                          "sourceCommit":  "",
-                         "changelog":  "Google Live Basemap \u0026 Hß╗ç tß╗ìa ─æß╗Ö 34 tß╗ënh/th├ánh VN-2000.",
+                         "changelog":  "Google Live Basemap \u0026 Hệ tọa độ 34 tỉnh/thành VN-2000.",
                          "enabledModules":  [
                                                 "Basemap"
                                             ],

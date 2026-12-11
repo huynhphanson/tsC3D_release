@@ -12,7 +12,7 @@ Thiết kế lại luồng google maps
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.7/tsC3D_Setup.zip) | [Xem nhãn v1.1.7](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.7)
 
-T─âng tß╗æc ─æß╗Ö tß║úi tile bß║ún ─æß╗ô
+Tăng tốc độ tải tile bản đồ
 
 ---
 
@@ -20,7 +20,7 @@ T─âng tß╗æc ─æß╗Ö tß║úi tile bß║ún ─æß╗ô
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.6/tsC3D_Setup.zip) | [Xem nhãn v1.1.6](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.6)
 
-Fix lß╗ùi nß╗ün google map l├ám chß║¡m hiß╗çu n─âng
+Fix lỗi nền google map làm chậm hiệu năng
 
 ---
 
@@ -28,7 +28,7 @@ Fix lß╗ùi nß╗ün google map l├ám chß║¡m hiß╗çu n─âng
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.5/tsC3D_Setup.zip) | [Xem nhãn v1.1.5](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.5)
 
-Fix lß╗ùi cß║¡p nhß║¡t phi├¬n bß║ún bß╗ï cache
+Fix lỗi cập nhật phiên bản bị cache
 
 ---
 
@@ -36,7 +36,7 @@ Fix lß╗ùi cß║¡p nhß║¡t phi├¬n bß║ún bß╗ï cache
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.4/tsC3D_Setup.zip) | [Xem nhãn v1.1.4](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.4)
 
-Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß╗úng
+Fix nền bản đồ nằm trên đối tượng
 
 ---
 
@@ -44,7 +44,7 @@ Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.3/tsC3D_Setup.zip) | [Xem nhãn v1.1.3](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.3)
 
-─Éiß╗üu chß╗ënh basemap t├ích biß╗çt bß║ún vß║╜
+Điều chỉnh basemap tách biệt bản vẽ
 
 ---
 
@@ -52,7 +52,7 @@ Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.2/tsC3D_Setup.zip) | [Xem nhãn v1.1.2](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.2)
 
-─É├│ng g├│i nß╗ün bß║ún ─æß╗ô
+Đóng gói nền bản đồ
 
 ---
 
@@ -60,7 +60,7 @@ Fix nß╗ün bß║ún ─æß╗ô nß║▒m tr├¬n ─æß╗æi t╞░ß
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.1/tsC3D_Setup.zip) | [Xem nhãn v1.1.1](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.1)
 
-Bß╗ò sung bß╗Ö update
+Bổ sung bộ update
 
 ---
 
@@ -68,7 +68,7 @@ Bß╗ò sung bß╗Ö update
 - **Công cụ mở:** `SMAP`, `SKMZ`, `CleanSync`, `SPOINT`, `SADJUST`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.0/tsC3D_Setup.zip) | [Xem nhãn v1.1.0](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.0)
 
-Google Live Basemap v├á streetview 1.0.2
+Google Live Basemap và streetview 1.0.2
 
 ---
 
@@ -76,7 +76,7 @@ Google Live Basemap v├á streetview 1.0.2
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.0.2/tsC3D_Setup.zip) | [Xem nhãn v1.0.2](https://github.com/huynhphanson/tsC3D_release/tree/v1.0.2)
 
-Google Live Basemap v├á streetview 1.0.2
+Google Live Basemap và streetview 1.0.2
 
 ---
 
@@ -84,7 +84,7 @@ Google Live Basemap v├á streetview 1.0.2
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.0.1/tsC3D_Setup.zip) | [Xem nhãn v1.0.1](https://github.com/huynhphanson/tsC3D_release/tree/v1.0.1)
 
-Google Live Basemap v├á streetview
+Google Live Basemap và streetview
 
 ---
 
@@ -92,7 +92,7 @@ Google Live Basemap v├á streetview
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.0.0/tsC3D_Setup.zip) | [Xem nhãn v1.0.0](https://github.com/huynhphanson/tsC3D_release/tree/v1.0.0)
 
-Google Live Basemap & Hß╗ç tß╗ìa ─æß╗Ö 34 tß╗ënh/th├ánh VN-2000.
+Google Live Basemap & Hệ tọa độ 34 tỉnh/thành VN-2000.
 
 ---
 
