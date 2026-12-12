@@ -4,7 +4,7 @@
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.9/tsC3D_Setup.zip) | [Xem nhãn v1.1.9](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.9)
 
-Cập nhật bản đồ cho win 10 và thiết lập lại RTDISPLAY
+Cập nhật định tuyến bản đồ cho Windows 10, khôi phục mặc định RTDISPLAY khi Pan ảnh ECW và sửa lỗi lặp thông báo cập nhật OTA
 
 ---
 
