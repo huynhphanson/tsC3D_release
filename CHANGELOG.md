@@ -1,6 +1,14 @@
 # Lịch sử phát hành tsC3D
 
-## `v1.1.8` (2026-12-11) — **Bản mới nhất**
+## `v1.1.9` (2026-12-12) — **Bản mới nhất**
+- **Công cụ mở:** `SMAP`
+- **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.9/tsC3D_Setup.zip) | [Xem nhãn v1.1.9](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.9)
+
+Cập nhật bản đồ cho win 10 và thiết lập lại RTDISPLAY
+
+---
+
+## `v1.1.8` (2026-12-11)
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.8/tsC3D_Setup.zip) | [Xem nhãn v1.1.8](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.8)
 

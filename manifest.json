@@ -1,13 +1,13 @@
 {
-  "version": "1.1.8",
-  "publishedAt": "2026-12-11",
+  "version": "1.1.9",
+  "publishedAt": "2026-12-12",
   "releaseKind": "patch",
-  "sourceCommit": "237358d",
-  "changelog": "Thiết kế lại luồng google maps",
-  "net48Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.8/packages/tsC3D.Shared.net48.dll",
-  "net48Sha256": "1a68b0d97d7a01beba2171c14c3e6e1c5c1efdcd838734432689760fe2579b0e",
-  "net80Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.8/packages/tsC3D.Shared.net80.dll",
-  "net80Sha256": "b35da15e04af03ea7de9e581b8bd827651bf7e1ffc93ad01cb35c0d700c5180a",
+  "sourceCommit": "7a6536f",
+  "changelog": "Cập nhật bản đồ cho win 10 và thiết lập lại RTDISPLAY",
+  "net48Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.9/packages/tsC3D.Shared.net48.dll",
+  "net48Sha256": "74f1dc44f7ad8653bc47c30d9df28b063caa2b081b6c71a2085b5de03571f24b",
+  "net80Url": "https://raw.githubusercontent.com/huynhphanson/tsC3D_release/v1.1.9/packages/tsC3D.Shared.net80.dll",
+  "net80Sha256": "e26952b4defc301b98472d379b97a15d04adb33f37158207f2842a9069743836",
   "redirectManifestUrl": "",
   "enabledModules": [ "Basemap" ]
 }

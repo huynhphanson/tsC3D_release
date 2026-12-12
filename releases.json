@@ -1,7 +1,20 @@
 {
-    "latestVersion":  "1.1.8",
-    "updatedAt":  "2026-12-11",
+    "latestVersion":  "1.1.9",
+    "updatedAt":  "2026-12-12",
     "releases":  [
+                     {
+                         "version":  "1.1.9",
+                         "publishedAt":  "2026-12-12",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "7a6536f",
+                         "changelog":  "Cập nhật bản đồ cho win 10 và thiết lập lại RTDISPLAY",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "74f1dc44f7ad8653bc47c30d9df28b063caa2b081b6c71a2085b5de03571f24b",
+                         "net80Sha256":  "e26952b4defc301b98472d379b97a15d04adb33f37158207f2842a9069743836",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.9/tsC3D_Setup.zip"
+                     },
                      {
                          "version":  "1.1.8",
                          "publishedAt":  "2026-12-11",
