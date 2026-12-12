@@ -1,6 +1,14 @@
 # Lịch sử phát hành tsC3D
 
-## `v1.1.9` (2026-12-12) — **Bản mới nhất**
+## `v1.1.10` (2026-12-12) — **Bản mới nhất**
+- **Công cụ mở:** `SMAP`
+- **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.10/tsC3D_Setup.zip) | [Xem nhãn v1.1.10](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.10)
+
+Sửa lỗi lặp thông báo cập nhật OTA khi tạo bản vẽ mới trong cùng phiên Civil 3D, đồng thời giữ khôi phục mặc định RTDISPLAY khi Pan ảnh ECW
+
+---
+
+## `v1.1.9` (2026-12-12)
 - **Công cụ mở:** `SMAP`
 - **Tải bộ cài:** [tsC3D_Setup.zip](https://github.com/huynhphanson/tsC3D_release/raw/v1.1.9/tsC3D_Setup.zip) | [Xem nhãn v1.1.9](https://github.com/huynhphanson/tsC3D_release/tree/v1.1.9)
 

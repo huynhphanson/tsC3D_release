@@ -1,7 +1,20 @@
 {
-    "latestVersion":  "1.1.9",
+    "latestVersion":  "1.1.10",
     "updatedAt":  "2026-12-12",
     "releases":  [
+                     {
+                         "version":  "1.1.10",
+                         "publishedAt":  "2026-12-12",
+                         "releaseKind":  "patch",
+                         "sourceCommit":  "a70e873",
+                         "changelog":  "Sửa lỗi lặp thông báo cập nhật OTA khi tạo bản vẽ mới trong cùng phiên Civil 3D, đồng thời giữ khôi phục mặc định RTDISPLAY khi Pan ảnh ECW",
+                         "enabledModules":  [
+                                                "Basemap"
+                                            ],
+                         "net48Sha256":  "b11e34cec953a0d9b81de2d460714097f12294c9038331ec0a8abcd4a3ea6956",
+                         "net80Sha256":  "cd5b5a14f93a61395d9fbf0b51b82615b54d1ca54596ea92f1577405dea2c185",
+                         "setupUrl":  "https://github.com/huynhphanson/tsC3D_release/raw/v1.1.10/tsC3D_Setup.zip"
+                     },
                      {
                          "version":  "1.1.9",
                          "publishedAt":  "2026-12-12",
